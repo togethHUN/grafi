@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Polygon?>
+<?import javafx.scene.text.Text?>
 
-
-<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" />
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Text layoutX="74.0" layoutY="70.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Pára" wrappingWidth="25.103515625" />
+      <Polygon fill="DODGERBLUE" layoutX="193.0" layoutY="147.0" points="22.0, 66.0, 100.0, 66.0, 99.0, 3.0, 125.0, 3.0, 63.0, -82.0, 38.0, -56.0, 38.0, -76.0, 22.0, -76.0, 22.0, -39.0, -8.0, 3.0, 22.0, 3.0" stroke="BLACK" strokeType="INSIDE" />
+      <Label id="label1" layoutX="85.0" layoutY="248.0" stylesheets="@style.css" text="Label" />
+      <TextField layoutX="300.0" layoutY="294.0" prefHeight="67.0" prefWidth="172.0" styleClass="input" stylesheets="@style.css" text="aaaa" />
+   </children>
+</Pane>
